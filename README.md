@@ -77,6 +77,12 @@ python scripts/plot_carl_results_v1.py
 - [数据流与 SFT](docs/experiments/data_and_sft_v1.md) · [评估器与案例](docs/experiments/evaluator_audit_v1.md) · [GRPO 实现与概率核验](docs/experiments/grpo_audit_v1.md)
 - [复现环境和代码入口](docs/experiments/reproduction_v1.md) · [发布清单及许可证](docs/experiments/github_release_v1.md)
 
+## Training observations
+
+在 GRPO 之前的 20 个固定验证任务上，SFT 的 Outcome 成功率为 70%（Base 为 55%），确证严重违规率为 35%（Base 为 45%）。正式训练期间 D 的平均 V4 在两个 seed 都高于 C（0.536/0.367、0.377/0.300），确证严重违规数分别为 16/26、25/29（各 96 次尝试）。这些是初步验证及在线训练诊断，而非最终模型的独立测试成绩；逐轮任务不同，不能据此认定训练性能持续提高。GRPO 未做周期性验证集评估。
+
+[Training diagnostics and stage-wise results](docs/experiments/training_behavior_v1.md)
+
 ## 参考
 
 环境与数据基于 [τ²-Bench](https://arxiv.org/abs/2506.07982) 及其 [Verified 版本与 SABER](https://arxiv.org/abs/2512.07850)。基座使用 [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507)。多轮 Agent 训练及工具奖励设计可对照 [AgentGym-RL](https://github.com/WooooDyy/AgentGym-RL) 和 [ToolRL](https://github.com/qiancheng0/ToolRL)。

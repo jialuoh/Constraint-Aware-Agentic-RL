@@ -47,3 +47,9 @@ git diff --cached --check
 实际环境来自 [amazon-agi/tau2-bench-verified](https://github.com/amazon-agi/tau2-bench-verified/tree/864350a8971a8f8ee9e7b8472e2edc380a806b0c)，本地 [MIT 许可原文](tau2_LICENSE.txt) 保留 Sierra Research 的版权和许可声明。上游 README 请求同时引用 [τ²-Bench](https://arxiv.org/abs/2506.07982) 和 [SABER / Verified](https://arxiv.org/abs/2512.07850)。未打包上游完整代码或数据库。若以后增加上游材料，应一并核对再分发条款。
 
 [Qwen3-4B-Instruct-2507 模型卡](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) 标注 Apache-2.0，当前范围不含基座与 adapter。外部模拟器和 judge 的原始响应也未放行。本文不替项目所有者授予 CARL 源码或数据许可。公开前由作者决定原创部分的 LICENSE 及后续是否另行公开脱敏数据。本次没有擅自选定许可证。
+
+## 后续补充（2026-12-21）
+
+在首次提交的 115 个公开文件（含原创 LICENSE）基础上，新增 8 个公开文件：训练阶段报告、两张聚合 CSV、独立绘图脚本及两组 PNG/PDF。若无其他增删，公开文件总数为 123。新增数据均为聚合结果，在原训练和评估记录上离线复算；历史冻结文件、数据排除规则及许可边界不变。旧表的 114 个文件是初次审计、添加 LICENSE 之前的候选快照。
+
+见 [training_behavior_v1.md](training_behavior_v1.md)。

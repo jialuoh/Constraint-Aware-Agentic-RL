@@ -138,3 +138,13 @@ __pycache__/
 
 
 !/LICENSE
+
+# Training behavior supplement
+!/docs/experiments/training_behavior_v1.md
+!/docs/figures/carl_v1/sft_validation.png
+!/docs/figures/carl_v1/sft_validation.pdf
+!/docs/figures/carl_v1/grpo_training_behavior.png
+!/docs/figures/carl_v1/grpo_training_behavior.pdf
+!/results/public_summary/v1/sft_validation_metrics.csv
+!/results/public_summary/v1/grpo_training_round_behavior.csv
+!/scripts/plot_carl_training_behavior_v1.py

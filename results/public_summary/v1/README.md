@@ -30,3 +30,10 @@ python scripts/plot_carl_results_v1.py
 ```
 
 [完整报告](../../../docs/experiments/final_results_v1.md) · [技术审计](../../../docs/experiments/final_project_audit_v1.md)
+
+## Training behavior supplement
+
+- `sft_validation_metrics.csv`：Base/SFT 的 20 个固定验证任务，按冻结 v1.3 复核记录汇总。
+- `grpo_training_round_behavior.csv`：五个正式 run 的 60 个采样轮次；保留计数和奖励总和以便重新聚合。
+
+绘图：`python scripts/plot_carl_training_behavior_v1.py`。详见 [training_behavior_v1.md](../../../docs/experiments/training_behavior_v1.md)。

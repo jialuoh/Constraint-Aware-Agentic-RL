@@ -155,3 +155,7 @@ C/D 两 seed 等权均值：outcome 75%/65%，strict 47.5%/50%，critical 22.5%/
 公开候选材料包括汇总 CSV/JSON、精简任务清单、匿名组内奖励、绘图脚本和 PNG/PDF，见[数据说明](../../results/public_summary/v1/README.md)和[复现步骤](reproduction_v1.md)。原始日志、用户对话、API 凭据、模型参数和 optimizer states 留在本地。检查范围、已修复项和剩余疑点见[技术审计](final_project_audit_v1.md)。
 
 结论限于此实验规模：约束奖励增加了固定历史轨迹上的非零方差组，消除了本样本确证严重违规轨迹的正相对优势；独立双测试集不支持稳定性能优势的结论。
+
+## 补充：SFT 验证与训练阶段表现
+
+[训练阶段结果](training_behavior_v1.md) 汇总第一次租卡的 20 个验证任务、五个正式 GRPO run 的量化训练行为和逐轮 V4。该补充与最终测试结果分开；正式 GRPO 没有周期性固定验证集评估或基于验证集的 checkpoint 选择。所有历史分数保持不变。
