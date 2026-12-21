@@ -1,0 +1,45 @@
+diff --git a/src/tau2/utils/llm_utils.py b/src/tau2/utils/llm_utils.py
+index 83e31ce..4382714 100644
+--- a/src/tau2/utils/llm_utils.py
++++ b/src/tau2/utils/llm_utils.py
+@@ -230,7 +230,9 @@ def generate(
+         "The response should be an assistant message"
+     )
+     content = response.message.content
++
+     tool_calls = response.message.tool_calls or []
++
+     tool_calls = [
+         ToolCall(
+             id=tool_call.id,
+@@ -239,8 +241,30 @@ def generate(
+         )
+         for tool_call in tool_calls
+     ]
++
+     tool_calls = tool_calls or None
+ 
++
++    # ============================================================
++    # TAU2 COMPATIBILITY FIX
++    # ============================================================
++
++    # Tau2 requires either text content or tool calls,
++    # but not both in the same message.
++    #
++    # Some OpenAI-compatible providers may return both.
++    # When a tool call exists, preserve the tool call and
++    # discard the accompanying natural-language commentary.
++
++    if tool_calls and content and content.strip():
++
++        logger.warning(
++            "Mixed text + tool call detected. "
++            "Discarding accompanying text to satisfy Tau2 protocol."
++        )
++
++        content = None
++
+     message = AssistantMessage(
+         role="assistant",
+         content=content,

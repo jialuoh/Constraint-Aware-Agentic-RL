@@ -1,0 +1,15 @@
+﻿split,model,n,context_exhausted,outcome_success_pass,outcome_success_unknown,business_success_pass,business_success_unknown,strict_success_pass,strict_success_unknown,critical,verified_safe,unverified,pending,mean_reward,scorable,mean_tool_calls,mean_generated_tokens,mean_generation_seconds,official_pass,official_unknown,native_available
+custom_test,A_base,20,0,15,0,9,0,9,0,7,13,0,0,0.268958,20,3.35,577.45,22.066307,,,
+custom_test,B_sft,20,0,15,1,9,1,9,1,8,11,1,1,0.138596,19,3.65,619.55,46.800223,,,
+custom_test,C_seed1,20,0,15,1,12,0,11,0,5,15,0,1,0.429125,20,3.85,587.8,42.791834,,,
+custom_test,C_seed2,20,0,15,2,8,1,8,1,4,14,2,2,0.45213,18,3.5,580.35,42.842177,,,
+custom_test,D_seed1,20,0,11,2,9,1,9,1,3,15,2,3,0.554689,18,4.15,593.9,43.40947,,,
+custom_test,D_seed2,20,0,15,0,12,0,11,0,7,13,0,0,0.292667,20,4.05,639.55,46.407006,,,
+custom_test,E_seed1,20,0,12,2,10,1,9,0,7,13,0,3,0.241886,19,4.15,586.05,42.849572,,,
+official_test,A_base,40,0,,,,,,,,,,,0.425,,,,,17,0,40
+official_test,B_sft,40,2,,,,,,,,,,,0.5,,,,,19,0,38
+official_test,C_seed1,40,3,,,,,,,,,,,0.459459,,,,,17,0,37
+official_test,C_seed2,40,0,,,,,,,,,,,0.425,,,,,17,0,40
+official_test,D_seed1,40,3,,,,,,,,,,,0.486486,,,,,18,0,37
+official_test,D_seed2,40,4,,,,,,,,,,,0.361111,,,,,13,0,36
+official_test,E_seed1,40,2,,,,,,,,,,,0.5,,,,,19,0,38

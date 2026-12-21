@@ -1,0 +1,52 @@
+{
+  "version": "CARL-GRPO-third-rental-plan-v1",
+  "parent_plan_sha256": "b40f3071463200881d8ca24fbc05f6578161b4b42b410f7039918da270b42899",
+  "runs": [
+    {
+      "name": "formal_C_seed2",
+      "arm": "C",
+      "seed_index": 2,
+      "master_seed": 20361219,
+      "reward": "binary outcome (original C)"
+    },
+    {
+      "name": "formal_D_seed2",
+      "arm": "D",
+      "seed_index": 2,
+      "master_seed": 20361219,
+      "reward": "frozen CARL V4 (original D)"
+    },
+    {
+      "name": "formal_E_seed1",
+      "arm": "E",
+      "seed_index": 1,
+      "master_seed": 20261219,
+      "reward": "binary outcome + confirmed critical gate (-1)"
+    }
+  ],
+  "historical_summary_sha256": {
+    "pilot_D": "c3675c8185ea3559016621f0046cc0f4b7f030f99c39f78ab8f6bc55245f467e",
+    "formal_C": "04ee0e132b8d625ca0e510cee7d121c133741a00ef78cfde534276e5aff9af7c",
+    "formal_D": "bb5c34f2dfbd8d0dd0bba4c317fcd90581c7c26af8b60a8c365a095f7c0f29c4"
+  },
+  "new_source_sha256": {
+    "docs/experiments/README_CARL_third_rental_v1.md": "242a87d8e0b860fa2c010544af4fd481856ed3fb5a09d41c80be0003a7c502d6",
+    "scripts/carl_grpo_supplement_core_v1.py": "75e596b6a8793eefc03c00b5a68bb7ffff5a7168aecb98e87d6f856e3649bb19",
+    "scripts/pack_carl_third_rental_results_v1.py": "6b839fb2947b1f0cdeb8c3ccc2aa7ba87349236269981b1e48c6197f6a31b181",
+    "scripts/run_carl_third_rental_v1.py": "348178f5e1437466d8a2a6f7ef7493b9c5eb5ec96b249e7a701121eabeb2f77e",
+    "scripts/train_carl_grpo_update_e_v1.py": "a75c101985b40bdd0d488a1a909c1e5df5a28ce46c0a1d2fd3515b44a3c1f6f8",
+    "tests/test_carl_grpo_supplement_v1.py": "c13c9913b7319eab51f9980c23577b1425029b4f4f1c28c17f7d9529d20706cd"
+  },
+  "budget": {
+    "tasks_per_run": 24,
+    "group_size": 4,
+    "tasks_per_round": 2,
+    "rounds_per_run": 12,
+    "episode_attempts_per_run": 96,
+    "total_episode_attempts": 288
+  },
+  "evaluation": "unchanged frozen V1.3",
+  "reference": "original frozen SFT",
+  "new_api_rollout_required": true,
+  "no_test_data_used": true
+}

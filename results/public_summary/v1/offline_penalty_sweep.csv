@@ -1,0 +1,9 @@
+﻿reward,lambda_value,groups,informative,critical_episodes,critical_positive_advantage
+C,,102,49,104,17
+D,,102,84,104,0
+E,,102,69,104,0
+lambda_0,0,102,49,104,17
+lambda_0.5,0.5,102,70,104,10
+lambda_1,1,102,70,104,4
+lambda_2,2,102,70,104,3
+lambda_4,4,102,70,104,2

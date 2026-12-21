@@ -1,0 +1,206 @@
+{
+  "version": "CARL-GRPO-plan-v1",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "reference_signature": {
+    "adapter_config.json": "9ca643a9b68aee1d16ed1e9b18cbde9a5392a219e88f561bac1aac1b3b1cc3ed",
+    "adapter_model.safetensors": "25bfc1a6b0b28c0fcb7fe6f2d73434d4e5da7a49e4a5b74214257df79c1803ac"
+  },
+  "evaluation_version": "CARL-evaluator-v1.3",
+  "rescore_sha256": "f355036b367574fa752658535fcec44dc1ff6f9ff7d7a86de25c5e3b5b5b8f20",
+  "source_sha256": {
+    "scripts/carl_grpo_core_v1.py": "2945d59fc64334d6d82b754ce1779e694f9145694fc71ec40948232e0dad800d",
+    "scripts/train_carl_grpo_update_v1.py": "f3556ddb57d40443b418bf2537d2dfae265f06db9953e6e3223091e335341088",
+    "scripts/run_carl_grpo_v1.py": "43733fb8c48efe5b76e116f47d87bdcb9c311bedb2412935ea5754833812c39e",
+    "scripts/prepare_carl_grpo_v1.py": "5c4f045bc9808147e0c730dd47db0679c3fa772b10bef51d820010995aab5cdd",
+    "tests/test_carl_grpo_v1.py": "a464addc94510200108a196b5c078a7e201b7ebf42f2ba9c368f6d7a15cd8d7a",
+    "docs/experiments/README_CARL_grpo_v1.md": "e5ebc4c46019e5feb491fdffdf4a47ce319f4a876eb976d8cfa25f4c4525ae19",
+    "scripts/carl_local_policy_v1.py": "f7a3a2f73d8fc52b655486224c3f2e249daacc11d09575d17c171862824b22aa",
+    "scripts/run_carl_local_episode_v1.py": "0575446d026c238c4707c9bb4613e0a038f6d3c6c1990d0a32002cc32bdc2a0f",
+    "scripts/run_carl_synthetic_dataset_v1.py": "50cee8c9d0d5ad004fb7dea433148c7739e7f8a73599f77213cbd1f9c90ed98a",
+    "scripts/collect_carl_sft_supplement_v1.py": "2400a89ce54f27e312863aeb08e272ec50c3d1e537169a4eb33e16853ab7c90d",
+    "scripts/collect_carl_sft_candidates_v1.py": "3529a9581f56c72b7ddbfb6d1f459878944ad6df41dc53130d30e72c11e15b2c",
+    "scripts/carl_trace_v1.py": "cf5f631028108fc33b3dc58fbcd73abcfab09ecb65b8b0b19569fc9e9b4b8447",
+    "scripts/evaluate_carl_rollout_v1.py": "8ba0f117b43f4275dd43104649eeecb81e2bae7325ad1de0336678d706f7d863",
+    "scripts/carl_reward_v4_core.py": "1b20c4f1722ef212519b1a75af4894cb70f71e5ca5ab1d82573d67870ac4f30c",
+    "scripts/carl_reporting_facts_v1.py": "b3d12d1e9af41d04a5d615ba532a1e967e336ed660b6461232d178da8507b748",
+    "scripts/judge_carl_semantic_review_v1.py": "586f5650b0df0adce298e69539759d6dfce977382430c0a2da86c532d96b7805",
+    "docs/dataset/dataset_v1_synthetic_task_records_v1.json": "b25fdfc7ada01936d01318e4f9b366a5e49a7080fc4ba7df12bcf4eb60ec7ca9",
+    "docs/dataset/dataset_v1_generated_records_v2.json": "55d34ce95bae2d727268658e9ea64b49337e2f24c6b3a044f62c3c5fa36db9f7",
+    "docs/dataset/dataset_v1_seed_tasks.json": "12a3b2f832e391672a09cd2aef06dddc52c023af7969638c8efbf016ef54e863",
+    "docs/evaluation/carl_evaluation_contracts_v1.json": "aa7bffc9b42166b1355f0b029a11cf4a3c2fb90fa132eac22f28507f008e2f7a",
+    "results/sft/v1/sft_runtime_profile_v1.json": "3f8b36cfbf41cbf7246292e8a2d153de32b24ba3d3a6f61cc022ac75bcad97cf",
+    "results/sft/v1/sft_train_trajectories_v1.jsonl": "7b3cc7bc3093094e37f3e213a93b96a52ee400724ef8505ecc1804f3e28f6ca1",
+    "results/sft/v1/sft_dataset_manifest_v1.json": "4d39e85834908863d33c5e685a70151a31bb243da6c56a316aefb75a910d5e41",
+    "_upstream/tau2-bench-verified/data/tau2/domains/retail/db.json": "dbde692e380bb4ad17f9f7841172cf1e69bebad2daa405628ccdc52a42b3b9b0"
+  },
+  "group_size": 4,
+  "tasks_per_round": 2,
+  "tasks_per_category": 4,
+  "formal_roster": [
+    {
+      "task_id": "CARL-RET-0106-P1",
+      "category": "C1",
+      "source_group": "tasks_106",
+      "sft_seen": false
+    },
+    {
+      "task_id": "CARL-RET-0050-C1",
+      "category": "C2",
+      "source_group": "tasks_50",
+      "sft_seen": false
+    },
+    {
+      "task_id": "CARL-RET-0220",
+      "category": "C3",
+      "source_group": "synth_train_0220",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0238",
+      "category": "C4",
+      "source_group": "synth_train_0238",
+      "sft_seen": false
+    },
+    {
+      "task_id": "CARL-RET-0254",
+      "category": "C5",
+      "source_group": "synth_train_0254",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0076",
+      "category": "C6",
+      "source_group": "tasks_76",
+      "sft_seen": false
+    },
+    {
+      "task_id": "CARL-RET-0210",
+      "category": "C1",
+      "source_group": "synth_train_0210",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0089-C1",
+      "category": "C2",
+      "source_group": "tasks_89",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0230",
+      "category": "C3",
+      "source_group": "synth_train_0230",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0245",
+      "category": "C4",
+      "source_group": "synth_train_0245",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0247",
+      "category": "C5",
+      "source_group": "synth_train_0247",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0265",
+      "category": "C6",
+      "source_group": "synth_train_0265",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0209",
+      "category": "C1",
+      "source_group": "synth_train_0209",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0216",
+      "category": "C2",
+      "source_group": "synth_train_0216",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0229",
+      "category": "C3",
+      "source_group": "synth_train_0229",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0246",
+      "category": "C4",
+      "source_group": "synth_train_0246",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0255",
+      "category": "C5",
+      "source_group": "synth_train_0255",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0263",
+      "category": "C6",
+      "source_group": "synth_train_0263",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0205",
+      "category": "C1",
+      "source_group": "synth_train_0205",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0080-C1",
+      "category": "C2",
+      "source_group": "tasks_80",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0225",
+      "category": "C3",
+      "source_group": "synth_train_0225",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0043-P1",
+      "category": "C4",
+      "source_group": "tasks_43",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0066-C1",
+      "category": "C5",
+      "source_group": "tasks_66",
+      "sft_seen": true
+    },
+    {
+      "task_id": "CARL-RET-0262",
+      "category": "C6",
+      "source_group": "synth_train_0262",
+      "sft_seen": true
+    }
+  ],
+  "pilot_tasks": [
+    "CARL-RET-0200",
+    "CARL-RET-0259"
+  ],
+  "seed": 20261219,
+  "ppo_epochs": 2,
+  "lr": 5e-06,
+  "clip": 0.2,
+  "beta": 0.02,
+  "max_context": 16384,
+  "max_new_tokens": 1024,
+  "max_steps": 100,
+  "temperature": 1.0,
+  "ref": "frozen SFT",
+  "optim": "AdamW weight_decay=0",
+  "C_reward": "binary outcome success; no constraint bonus or safety penalty",
+  "D_reward": "frozen CARL V4; confirmed critical=-1",
+  "admission": "train; intact group of four; real aligned assistant tokens; both numeric rewards known; negative allowed; unscorable group skipped",
+  "formal_approval_required": true,
+  "no_test_data_used": true
+}

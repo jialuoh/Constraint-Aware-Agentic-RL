@@ -1,0 +1,6 @@
+﻿model,attempts,admitted,accepted_groups,accepted_episodes,informative_groups,updated_rounds,optimizer_steps,outcome_admitted,v4_admitted,critical_all,critical_admitted,mean_kl,peak_gpu_gib
+C_seed1,96,93,21,84,9,7,14,0.677419,0.367019,26,26,0.00073,18.185546875
+C_seed2,96,90,20,80,13,8,16,0.7,0.300493,29,28,0.00082,20.646484375
+D_seed1,96,92,20,80,16,11,22,0.673913,0.536357,16,16,0.001527,23.046875
+D_seed2,96,93,21,84,17,11,22,0.666667,0.376785,25,25,0.000968,22.611328125
+E_seed1,96,91,20,80,14,11,22,0.714286,0.455006,22,21,0.001157,16.685546875
